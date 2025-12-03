@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>2026 Calendar Homepage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f6ff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: #4a6cf7;
+            color: white;
+            padding: 20px 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .months {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .month-box {
+            background: black;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        .month-box:hover {
+            transform: scale(1.05);
+            background: #lightblue;
+        }
+        a {
+            text-decoration: none;
+            color: lightblue;
+        }
+    </style>
+</head>
+<body>
+
+<header> 2026 CALENDAR</header>
+
+<div class="container">
+    <h2>Select a Month</h2>
+
+    <div class="months">
+        <a href="january.html" class="month-box">January</a>
+        <a href="february.html" class="month-box">February</a>
+        <a href="march.html" class="month-box">March</a>
+        <a href="april.html" class="month-box">April</a>
+        <a href="may.html" class="month-box">May</a>
+        <a href="june.html" class="month-box">June</a>
+        <a href="july.html" class="month-box">July</a>
+        <a href="august.html" class="month-box">August</a>
+        <a href="september.html" class="month-box">September</a>
+        <a href="october.html" class="month-box">October</a>
+        <a href="november.html" class="month-box">November</a>
+        <a href="december.html" class="month-box">December</a>
+    </div>
+</div>
+
+</body>
+</html>
